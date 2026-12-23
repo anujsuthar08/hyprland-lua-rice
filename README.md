@@ -21,6 +21,17 @@ Targets **Hyprland 0.56.x on Arch Linux** (developed on a 1920x1080@144 laptop â
 > `hypridle`, `hyprsunset` and `rofi` are separate apps and keep their own
 > formats â€” do not "convert" those files.
 
+## Newer themes
+
+Four newer themes, each a complete desktop in its own repo with its own installer:
+
+| theme | look |
+|---|---|
+| [**Daylight**](https://github.com/anujsuthar08/hyprland-daylight) | a glass bar lit by the real sun |
+| [**Mix**](https://github.com/anujsuthar08/hyprland-mix) | a picture frame round the screen, with paintings that follow the sky |
+| [**Viewfinder**](https://github.com/anujsuthar08/hyprland-viewfinder) | a cinema camera's display |
+| [**Paste-up**](https://github.com/anujsuthar08/hyprland-paste-up) | cut paper, tape and torn pages |
+
 ## Contents
 
 - [What's in it](#whats-in-it)
